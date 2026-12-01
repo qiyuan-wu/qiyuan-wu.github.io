@@ -22,6 +22,9 @@ export const TOPICS = [
       'compressible flow',
       'biological fluid dynamics',
       'multiphase flows',
+      'modal decomposition',
+      'machine learning',
+      'wave-driven propulsion',
     ],
   },
   {
