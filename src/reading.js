@@ -1,16 +1,18 @@
 // Topics of interest, shown on /reading as one card: each area is a heading
 // with its topics in a comma-separated line underneath, in the order here.
+// A topic is a plain string, or { name, book: { title, by } } when there's a
+// textbook I'm learning it from — the book is shown right after the topic.
 export const TOPICS = [
   {
     area: 'Physics & Applied Mathematics',
     items: [
-      'Classical mechanics',
+      { name: 'Classical mechanics', book: { title: 'Classical Mechanics', by: 'John R. Taylor' } },
       'relativity',
-      'dynamical systems',
+      { name: 'dynamical systems', book: { title: 'Nonlinear Dynamics and Chaos', by: 'Steven H. Strogatz' } },
       'optimal control',
       'causality',
-      'electrodynamics',
-      'quantum mechanics',
+      { name: 'electrodynamics', book: { title: 'Introduction to Electrodynamics', by: 'David J. Griffiths' } },
+      { name: 'quantum mechanics', book: { title: 'Introduction to Quantum Mechanics', by: 'David J. Griffiths' } },
       'statistical mechanics',
     ],
   },
@@ -19,7 +21,10 @@ export const TOPICS = [
     items: [
       'Turbulence',
       'transition',
-      'compressible flow',
+      {
+        name: 'compressible flow',
+        book: { title: 'Modern Compressible Flow: With Historical Perspective', by: 'John D. Anderson Jr.' },
+      },
       'biological fluid dynamics',
       'multiphase flows',
       'modal decomposition',
@@ -29,7 +34,12 @@ export const TOPICS = [
   },
   {
     area: 'Chemistry & Thermodynamics',
-    items: ['Physical chemistry', 'thermodynamics', 'nucleation', 'phase transitions'],
+    items: [
+      'Physical chemistry',
+      { name: 'thermodynamics', book: { title: 'Engineering and Chemical Thermodynamics', by: 'Milo D. Koretsky' } },
+      'nucleation',
+      'phase transitions',
+    ],
   },
   {
     area: 'Biology & Natural History',
@@ -50,12 +60,3 @@ export const TOPICS = [
   },
 ]
 
-// The textbooks behind some of those topics, shown as a second card.
-export const TEXTBOOKS = [
-  { title: 'Classical Mechanics', by: 'John R. Taylor' },
-  { title: 'Introduction to Quantum Mechanics', by: 'David J. Griffiths' },
-  { title: 'Introduction to Electrodynamics', by: 'David J. Griffiths' },
-  { title: 'Modern Compressible Flow: With Historical Perspective', by: 'John D. Anderson Jr.' },
-  { title: 'Engineering and Chemical Thermodynamics', by: 'Milo D. Koretsky' },
-  { title: 'Nonlinear Dynamics and Chaos', by: 'Steven H. Strogatz' },
-]

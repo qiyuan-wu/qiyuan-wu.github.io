@@ -1,6 +1,21 @@
-import { TOPICS, TEXTBOOKS } from '../reading.js'
+import { Fragment } from 'react'
+import { TOPICS } from '../reading.js'
 import { useDocumentTitle } from '../useDocumentTitle.js'
 import { useLanguage } from '../i18n.jsx'
+
+// A topic, with its textbook in parentheses when it has one.
+function Topic({ item }) {
+  if (typeof item === 'string') return item
+  const { name, book } = item
+  return (
+    <>
+      {name}{' '}
+      <span className="topic-book">
+        (<cite>{book.title}</cite> — {book.by})
+      </span>
+    </>
+  )
+}
 
 export default function Reading() {
   const { t } = useLanguage()
@@ -13,20 +28,16 @@ export default function Reading() {
         {TOPICS.map(({ area, items }) => (
           <div key={area} className="topics-area">
             <h2>{area}</h2>
-            <p>{items.join(', ')}</p>
+            <p>
+              {items.map((item, i) => (
+                <Fragment key={i}>
+                  {i > 0 && ', '}
+                  <Topic item={item} />
+                </Fragment>
+              ))}
+            </p>
           </div>
         ))}
-      </div>
-
-      <div className="topics-card">
-        <h1>{t('reading.textbooks')}</h1>
-        <ul className="textbook-list">
-          {TEXTBOOKS.map((b) => (
-            <li key={b.title}>
-              <cite>{b.title}</cite> <span>— {b.by}</span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   )
