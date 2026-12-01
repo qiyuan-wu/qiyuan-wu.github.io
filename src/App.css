@@ -3072,3 +3072,14 @@ select.courses-status:hover {
   margin: 8px 0 0;
   color: var(--text-dim);
 }
+
+.tracker-area + .tracker-area {
+  margin-top: 22px;
+}
+
+.tracker-area h3 {
+  margin: 14px 0 0;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
