@@ -1,4 +1,4 @@
-import { TOPICS } from '../reading.js'
+import { TOPICS, TEXTBOOKS } from '../reading.js'
 import { useDocumentTitle } from '../useDocumentTitle.js'
 import { useLanguage } from '../i18n.jsx'
 
@@ -16,6 +16,17 @@ export default function Reading() {
             <p>{items.join(', ')}</p>
           </div>
         ))}
+      </div>
+
+      <div className="topics-card">
+        <h1>{t('reading.textbooks')}</h1>
+        <ul className="textbook-list">
+          {TEXTBOOKS.map((b) => (
+            <li key={b.title}>
+              <cite>{b.title}</cite> <span>— {b.by}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

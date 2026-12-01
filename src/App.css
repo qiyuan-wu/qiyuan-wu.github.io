@@ -3101,3 +3101,22 @@ select.courses-status:hover {
   color: var(--text-dim);
   line-height: 1.6;
 }
+
+.topics-card + .topics-card {
+  margin-top: 20px;
+}
+
+.textbook-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  line-height: 1.9;
+}
+
+.textbook-list cite {
+  font-style: italic;
+}
+
+.textbook-list span {
+  color: var(--text-dim);
+}

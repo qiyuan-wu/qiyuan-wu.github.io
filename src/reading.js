@@ -46,3 +46,13 @@ export const TOPICS = [
     items: ['Station Eleven', 'Animal Farm'],
   },
 ]
+
+// The textbooks behind some of those topics, shown as a second card.
+export const TEXTBOOKS = [
+  { title: 'Classical Mechanics', by: 'John R. Taylor' },
+  { title: 'Introduction to Quantum Mechanics', by: 'David J. Griffiths' },
+  { title: 'Introduction to Electrodynamics', by: 'David J. Griffiths' },
+  { title: 'Modern Compressible Flow: With Historical Perspective', by: 'John D. Anderson Jr.' },
+  { title: 'Engineering and Chemical Thermodynamics', by: 'Milo D. Koretsky' },
+  { title: 'Nonlinear Dynamics and Chaos', by: 'Steven H. Strogatz' },
+]
