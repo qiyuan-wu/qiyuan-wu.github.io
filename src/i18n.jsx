@@ -75,7 +75,6 @@ const STRINGS = {
     'reading.status.done': 'done',
     'tracker.empty': 'Nothing here yet.',
     'colleges.title': 'Places I’d like to work',
-    'colleges.sub': 'Departments and groups I’d be glad to end up in.',
 
     'blog.title': 'Blog',
     'blog.empty': 'Nothing here yet.',
@@ -161,7 +160,6 @@ const STRINGS = {
     'reading.status.done': '读完',
     'tracker.empty': '暂无内容。',
     'colleges.title': '想去的地方',
-    'colleges.sub': '将来愿意去工作的院系和课题组。',
 
     'notfound.title': '页面不存在',
     'notfound.back': '返回首页 →',

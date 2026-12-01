@@ -24,7 +24,6 @@ export default function Colleges() {
     <section className="page-section tracker-page">
       <div className="section-head">
         <h1>{t('colleges.title')}</h1>
-        <p className="section-sub">{t('colleges.sub')}</p>
       </div>
       {COLLEGES.length === 0 ? (
         <p className="tracker-empty">{t('tracker.empty')}</p>
