@@ -1,19 +1,16 @@
 import { Fragment } from 'react'
-import { TOPICS, PAPERS } from '../reading.js'
+import { Link } from 'react-router-dom'
+import { TOPICS, slugOf } from '../reading.js'
 import { useDocumentTitle } from '../useDocumentTitle.js'
 import { useLanguage } from '../i18n.jsx'
 
-// A topic, with its textbook in parentheses when it has one.
+// A topic with resources links to its own page; the rest are plain text.
 function Topic({ item }) {
   if (typeof item === 'string') return item
-  const { name, book } = item
   return (
-    <>
-      {name}{' '}
-      <span className="topic-book">
-        (<cite>{book.title}</cite> — {book.by})
-      </span>
-    </>
+    <Link to={`/reading/${slugOf(item.name)}`} className="topic-link">
+      {item.name}
+    </Link>
   )
 }
 
@@ -36,25 +33,6 @@ export default function Reading() {
                 </Fragment>
               ))}
             </p>
-          </div>
-        ))}
-      </div>
-
-      <div className="topics-card">
-        <h1>{t('reading.papers')}</h1>
-        {PAPERS.map(({ group, items }) => (
-          <div key={group} className="topics-area">
-            <h2>{group}</h2>
-            <ul className="paper-list">
-              {items.map((p) => (
-                <li key={p.doi}>
-                  {p.authors} ({p.year}). {p.title}. <cite>{p.journal}</cite>, {p.details}.{' '}
-                  <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">
-                    DOI
-                  </a>
-                </li>
-              ))}
-            </ul>
           </div>
         ))}
       </div>

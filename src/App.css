@@ -3102,13 +3102,26 @@ select.courses-status:hover {
   line-height: 1.6;
 }
 
-.topic-book {
-  color: #6f7682;
-  font-size: 0.9em;
+.topic-link {
+  color: var(--accent);
+  text-decoration: none;
 }
 
-.topics-card + .topics-card {
-  margin-top: 20px;
+.topic-link:hover {
+  text-decoration: underline;
+}
+
+.topic-back {
+  margin: 0 0 14px;
+}
+
+.topic-back a {
+  color: var(--text-dim);
+  text-decoration: none;
+}
+
+.topic-back a:hover {
+  color: var(--accent);
 }
 
 .paper-list {

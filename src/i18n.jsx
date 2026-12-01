@@ -68,6 +68,8 @@ const STRINGS = {
 
     'reading.title': 'Topics of interest',
     'reading.papers': 'Papers',
+    'reading.textbooks': 'Textbooks',
+    'reading.back': '← All topics',
     'tracker.empty': 'Nothing here yet.',
     'colleges.title': 'Places I’d like to work',
 
@@ -148,6 +150,8 @@ const STRINGS = {
 
     'reading.title': '感兴趣的话题',
     'reading.papers': '论文',
+    'reading.textbooks': '教材',
+    'reading.back': '← 全部话题',
     'tracker.empty': '暂无内容。',
     'colleges.title': '想去的地方',
 
