@@ -12,6 +12,8 @@ import Guwen from './pages/Guwen.jsx'
 import Courses from './pages/Courses.jsx'
 import YearPlan from './pages/YearPlan.jsx'
 import CoreCourses from './pages/CoreCourses.jsx'
+import Reading from './pages/Reading.jsx'
+import Colleges from './pages/Colleges.jsx'
 import Admin from './pages/Admin.jsx'
 import NotFound from './pages/NotFound.jsx'
 import './App.css'
@@ -38,6 +40,8 @@ export default function App() {
         <Route path="courses" element={<Courses />} />
         <Route path="courses/plan" element={<YearPlan />} />
         <Route path="courses/core" element={<CoreCourses />} />
+        <Route path="reading" element={<Reading />} />
+        <Route path="colleges" element={<Colleges />} />
         <Route path="cv" element={<Navigate to="/" replace />} />
         <Route path="admin" element={<Admin />} />
         <Route path="*" element={<NotFound />} />

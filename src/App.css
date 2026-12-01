@@ -2991,3 +2991,84 @@ select.courses-status:hover {
   overflow-y: hidden;
   padding: 4px 0;
 }
+
+/* ---- Reading list / colleges ---------------------------------------- */
+
+.tracker-page {
+  max-width: 760px;
+}
+
+.tracker-group + .tracker-group {
+  margin-top: 36px;
+}
+
+.tracker-group h2 {
+  margin: 0 0 6px;
+  color: var(--rank);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.tracker-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tracker-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tracker-list li.is-done .tracker-main > :first-child {
+  color: var(--text-dim);
+}
+
+.tracker-main > a,
+.tracker-main > span:first-child {
+  color: var(--text);
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.tracker-main > a:hover {
+  color: var(--accent);
+}
+
+.tracker-meta {
+  margin-left: 10px;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+.tracker-note {
+  margin: 4px 0 0;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+}
+
+.tracker-status {
+  flex: none;
+  padding: 2px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.tracker-status.status-reading {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tracker-empty {
+  margin: 8px 0 0;
+  color: var(--text-dim);
+}

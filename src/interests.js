@@ -5,6 +5,7 @@ export const INTERESTS = [
   { to: '/tree', label: 'nav.tree' },
   { to: '/guwen', label: 'nav.guwen' },
   { to: '/courses', label: 'nav.courses' },
+  { to: '/reading', label: 'nav.reading' },
   { to: '/games', label: 'nav.games' },
   { to: '/soccer', label: 'nav.soccer' },
   { to: '/projects', label: 'nav.projects' },
