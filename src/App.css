@@ -3106,3 +3106,27 @@ select.courses-status:hover {
   color: #6f7682;
   font-size: 0.9em;
 }
+
+.topics-card + .topics-card {
+  margin-top: 20px;
+}
+
+.paper-list {
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.paper-list li + li {
+  margin-top: 6px;
+}
+
+.paper-list a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.paper-list a:hover {
+  text-decoration: underline;
+}

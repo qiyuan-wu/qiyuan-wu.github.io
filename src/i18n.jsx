@@ -67,6 +67,7 @@ const STRINGS = {
     'tree.empty': 'Two species is the minimum for a tree. There are {n} so far.',
 
     'reading.title': 'Topics of interest',
+    'reading.papers': 'Papers',
     'tracker.empty': 'Nothing here yet.',
     'colleges.title': 'Places I’d like to work',
 
@@ -146,6 +147,7 @@ const STRINGS = {
     'blog.back': '← 全部文章',
 
     'reading.title': '感兴趣的话题',
+    'reading.papers': '论文',
     'tracker.empty': '暂无内容。',
     'colleges.title': '想去的地方',
 

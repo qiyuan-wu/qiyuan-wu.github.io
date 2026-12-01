@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { TOPICS } from '../reading.js'
+import { TOPICS, PAPERS } from '../reading.js'
 import { useDocumentTitle } from '../useDocumentTitle.js'
 import { useLanguage } from '../i18n.jsx'
 
@@ -36,6 +36,25 @@ export default function Reading() {
                 </Fragment>
               ))}
             </p>
+          </div>
+        ))}
+      </div>
+
+      <div className="topics-card">
+        <h1>{t('reading.papers')}</h1>
+        {PAPERS.map(({ group, items }) => (
+          <div key={group} className="topics-area">
+            <h2>{group}</h2>
+            <ul className="paper-list">
+              {items.map((p) => (
+                <li key={p.doi}>
+                  {p.authors} ({p.year}). {p.title}. <cite>{p.journal}</cite>, {p.details}.{' '}
+                  <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer">
+                    DOI
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>
