@@ -3073,13 +3073,31 @@ select.courses-status:hover {
   color: var(--text-dim);
 }
 
-.tracker-area + .tracker-area {
-  margin-top: 22px;
+.topics-card {
+  padding: clamp(22px, 4vw, 34px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
 }
 
-.tracker-area h3 {
-  margin: 14px 0 0;
-  color: var(--text);
-  font-size: 0.95rem;
+.topics-card h1 {
+  margin: 0 0 24px;
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+}
+
+.topics-area + .topics-area {
+  margin-top: 20px;
+}
+
+.topics-area h2 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
   font-weight: 700;
+}
+
+.topics-area p {
+  margin: 0;
+  color: var(--text-dim);
+  line-height: 1.6;
 }
