@@ -11,6 +11,7 @@ export const TOPICS = [
     area: 'Physics & Applied Mathematics',
     items: [
       { name: 'Classical mechanics', books: [{ title: 'Classical Mechanics', by: 'John R. Taylor' }] },
+      'astrodynamics (spacecraft orbits and maneuvers)',
       'relativity',
       { name: 'dynamical systems', books: [{ title: 'Nonlinear Dynamics and Chaos', by: 'Steven H. Strogatz' }] },
       'optimal control',
@@ -18,6 +19,14 @@ export const TOPICS = [
       { name: 'electrodynamics', books: [{ title: 'Introduction to Electrodynamics', by: 'David J. Griffiths' }] },
       { name: 'quantum mechanics', books: [{ title: 'Introduction to Quantum Mechanics', by: 'David J. Griffiths' }] },
       'statistical mechanics',
+    ],
+  },
+  {
+    area: 'Mathematics & Statistics',
+    items: [
+      { name: 'Real analysis', books: [{ title: 'Understanding Analysis', by: 'Stephen Abbott' }] },
+      'partial differential equations (PDEs)',
+      'statistical inference',
     ],
   },
   {
