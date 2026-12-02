@@ -32,7 +32,15 @@ export const TOPICS = [
   {
     area: 'Fluid Dynamics',
     items: [
-      'Turbulence',
+      {
+        name: 'Fluid mechanics',
+        books: [
+          { title: 'Fluid Mechanics (6th ed.)', by: 'Pijush K. Kundu, Ira M. Cohen, and David R. Dowling' },
+          { title: 'Basic Fluid Mechanics (5th ed.)', by: 'David C. Wilcox' },
+          { title: 'Incompressible Flow (4th ed.)', by: 'Ronald L. Panton' },
+        ],
+      },
+      'turbulence',
       'transition',
       {
         name: 'compressible flow',
