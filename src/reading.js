@@ -15,7 +15,14 @@ export const TOPICS = [
       'relativity',
       { name: 'dynamical systems', books: [{ title: 'Nonlinear Dynamics and Chaos', by: 'Steven H. Strogatz' }] },
       'optimal control',
-      'causality',
+      {
+        name: 'causality',
+        further: [
+          { heading: 'Theoretical foundation', papers: ['runge2023'] },
+          { heading: 'Fluid mechanics applications', papers: ['wang2026'] },
+          { heading: 'Information-theoretic causality', papers: ['martinezsanchez2024'] },
+        ],
+      },
       { name: 'electrodynamics', books: [{ title: 'Introduction to Electrodynamics', by: 'David J. Griffiths' }] },
       { name: 'quantum mechanics', books: [{ title: 'Introduction to Quantum Mechanics', by: 'David J. Griffiths' }] },
       'statistical mechanics',
@@ -139,6 +146,30 @@ export const PAPERS = {
     journal: 'AIAA Journal',
     details: '58(3), 1023–1033',
     doi: '10.2514/1.J058809',
+  },
+  runge2023: {
+    authors: 'Runge, J., Gerhardus, A., Varando, G., Eyring, V., & Camps-Valls, G.',
+    year: 2023,
+    title: 'Causal inference for time series',
+    journal: 'Nature Reviews Earth & Environment',
+    details: '4(7), 487–505',
+    doi: '10.1038/s43017-023-00431-y',
+  },
+  wang2026: {
+    authors: 'Wang, Y., Zhao, Y., Kou, J., Li, W., & Zhang, W.',
+    year: 2026,
+    title: 'Causal inference in fluid mechanics: Introduction, progress, and outlook',
+    journal: 'Physics of Fluids',
+    details: '38(7), 071301',
+    doi: '10.1063/5.0333270',
+  },
+  martinezsanchez2024: {
+    authors: 'Martínez-Sánchez, Á., Arranz, G., & Lozano-Durán, A.',
+    year: 2024,
+    title: 'Decomposing causality into its synergistic, unique, and redundant components',
+    journal: 'Nature Communications',
+    details: '15, 9296',
+    doi: '10.1038/s41467-024-53373-4',
   },
 }
 
