@@ -2456,7 +2456,8 @@ select.courses-status:hover {
   border-color: color-mix(in srgb, var(--track, var(--accent)) 50%, var(--border));
 }
 
-.courses-status.is-taking {
+.courses-status.is-taking,
+.courses-status.is-reading {
   color: var(--bg);
   background: color-mix(in srgb, var(--track, var(--accent)) 70%, var(--bg));
   border-color: transparent;
@@ -3142,4 +3143,50 @@ select.courses-status:hover {
 
 .paper-list a:hover {
   text-decoration: underline;
+}
+
+/* ---- Reading progress on topic pages ------------------------------- */
+
+.reading-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.reading-item.is-done .reading-item-main {
+  opacity: 0.6;
+}
+
+.reading-progress {
+  display: inline-flex;
+  flex: none;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.reading-at {
+  width: 7.5em;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.75rem;
+}
+
+.reading-now {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.reading-now-at {
+  color: var(--text-dim);
+}
+
+.reading-tally {
+  margin-top: 8px !important;
+  font-size: 0.85rem;
 }

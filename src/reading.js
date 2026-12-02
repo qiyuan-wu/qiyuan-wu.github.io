@@ -153,3 +153,20 @@ export function findTopic(slug) {
   }
   return null
 }
+
+// The key a book or paper's progress is stored under (see useReadingProgress).
+export const bookKey = (book) => `book:${slugOf(book.title)}`
+
+// Every book and paper with the topic it sits under, for the progress summary.
+export function allResources() {
+  const out = []
+  for (const { items } of TOPICS) {
+    for (const topic of items) {
+      if (typeof topic === 'string') continue
+      for (const book of topic.books ?? []) out.push({ key: bookKey(book), book, topic })
+      const ids = [...(topic.papers ?? []), ...(topic.further ?? []).flatMap((f) => f.papers)]
+      for (const id of ids) out.push({ key: id, paper: PAPERS[id], topic })
+    }
+  }
+  return out
+}
