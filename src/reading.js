@@ -32,6 +32,7 @@ export const TOPICS = [
     area: 'Mathematics & Statistics',
     items: [
       { name: 'Real analysis', books: [{ title: 'Understanding Analysis', by: 'Stephen Abbott' }] },
+      'numerical linear algebra',
       'partial differential equations (PDEs)',
       'statistical inference',
     ],
