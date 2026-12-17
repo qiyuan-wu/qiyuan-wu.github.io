@@ -2,4 +2,4 @@
 title: East Asian Gang Political Compass
 ---
 
-[![Political compass with seven dots across the left–right and authority–liberty axes.](/journal/east-asian-gang-political-compass.png)](/journal/east-asian-gang-political-compass.png)
+[![Political compass showing Bill, Glenn, Seonggeun, Yanxin, Vinh, Ryan, and Minseo.](/journal/east-asian-gang-political-compass.png?v=2)](/journal/east-asian-gang-political-compass.png?v=2)
